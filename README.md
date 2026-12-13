@@ -2,7 +2,7 @@
 
 Filter an Oracle APEX Interactive Grid in plain language, powered by Generative AI. **The AI never writes SQL.**
 
-![Demo](./igsmartfilter.gif)
+![Demo](./igsmartfilter.png)
 
 Type *"overdue tasks for Sales, high priority"*: the grid is filtered with its **native** Interactive Grid filters, and one sentence confirms what was understood.
 
