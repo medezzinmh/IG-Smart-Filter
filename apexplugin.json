@@ -1,0 +1,34 @@
+{
+  "name": "IG Smart Filter",
+  "version": "1.0",
+  "description": "Filter an Oracle APEX Interactive Grid in plain language with Generative AI. The AI returns a filter list that is validated on the server and applied as native Interactive Grid filters: no SQL is ever generated.",
+  "keywords": ["apex", "interactive grid", "filter", "generative ai", "apex_ai", "natural language"],
+  "homepage": "https://github.com/medezzinmh/ig-smart-filter",
+  "bugs": {
+    "url" : "https://github.com/medezzinmh/ig-smart-filter/issues",
+    "email" : "mohamedezzinmahmoudi@gmail.com"
+  },
+  "license": "MIT",
+  "commercial": "No",
+  "author": {
+    "name": "Mahmoudi Mohamed Ezzin",
+    "email" : "mohamedezzinmahmoudi@gmail.com",
+    "url": "https://www.linkedin.com/in/mohamed-ezzin-mahmoudi-106604b1/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/medezzinmh/ig-smart-filter.git"
+  },
+  "oracle": {
+    "versions" : ["19.0.0.0", "23.0.0.0"],
+    "apex": {
+      "versions": ["26.2"],
+      "plugin": {
+        "internalName": "IG.SMARTFILTER",
+        "type": "dynamic action",
+        "demo": "https://medezzinmh.com/sites/r/byteapex/apex-dev-hub/ig-smart-filter",
+        "previewImage": "https://raw.githubusercontent.com/medezzinmh/ig-smart-filter/main/igsmartfilter.gif"
+      }
+    }
+  }
+}
